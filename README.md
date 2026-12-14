@@ -16,4 +16,4 @@ SQL and Power BI analysis of 100K e-commerce orders.
 - CSV files: query outputs used in the dashboard
 
 ## Tools
-SQL, Power BI, DAX
+SQL, Power BI
